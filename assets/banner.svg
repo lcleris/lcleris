@@ -65,7 +65,7 @@
   <line x1="54" y1="76" x2="490" y2="76" stroke="#4a7a9b" stroke-width="0.5" opacity="0.35"/>
 
   <!-- Tagline -->
-  <text x="54" y="95" font-family="'SF Mono','Fira Code',monospace" font-size="10" fill="#4a7a9b" letter-spacing="1.5" opacity="0.9">Belgium · React · React Native · Go · TypeScript</text>
+  <text x="54" y="95" font-family="'SF Mono','Fira Code',monospace" font-size="10" fill="#4a7a9b" letter-spacing="1.5" opacity="0.9">Belgium · React · React Native · Rust · Agentic coding</text>
 
   <!-- Keyboard keys -->
   <g opacity="0.18" fill="#8ab4cc">
