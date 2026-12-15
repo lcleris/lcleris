@@ -1,99 +1,92 @@
-<svg viewBox="0 0 860 610" xmlns="http://www.w3.org/2000/svg">
+<svg viewBox="0 0 860 590" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="ebg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#161e2d"/>
-      <stop offset="100%" stop-color="#1a2535"/>
-    </linearGradient>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#22324a"/>
+    </pattern>
   </defs>
-  <rect width="860" height="610" fill="url(#ebg)" rx="14"/>
-  <rect x="0" y="0" width="4" height="610" fill="#d4784a" rx="2" opacity="0.85"/>
+  <rect width="860" height="590" rx="12" fill="#141c29"/>
+  <rect width="860" height="590" rx="12" fill="url(#dots)"/>
 
-  <!-- Title -->
-  <text x="36" y="44" font-family="'SF Pro Display','Segoe UI',sans-serif" font-size="13" font-weight="600" fill="#4a7a9b" letter-spacing="4">EXPERIENCE</text>
-  <line x1="36" y1="54" x2="828" y2="54" stroke="#2a3f58" stroke-width="1"/>
+  <text x="40" y="40" font-family="'SF Mono','Fira Code',monospace" font-size="11" letter-spacing="3" fill="#4a7a9b">// EXPERIENCE</text>
+  <line x1="48" y1="78" x2="48" y2="518" stroke="#2a3f58" stroke-width="2"/>
+  <line x1="48" y1="78" x2="48" y2="166" stroke="#d4784a" stroke-width="2"/>
 
-  <!-- ── Vertuoza (current) ── -->
-  <circle cx="36" cy="86" r="7" fill="#1d9e75"/>
-  <text x="60" y="82" font-family="'SF Pro Display','Segoe UI',sans-serif" font-size="20" font-weight="700" fill="#e8e4d8">Vertuoza</text>
-  <text x="60" y="102" font-family="'SF Pro Display','Segoe UI',sans-serif" font-size="14" fill="#5a8aaa">Software Engineer · Nivelles, Belgium</text>
-  <text x="828" y="82" font-family="'SF Mono','Fira Code',monospace" font-size="13" fill="#1d9e75" text-anchor="end">current</text>
-  <rect x="60" y="112" width="60" height="22" rx="5" fill="#20232a" stroke="#61dafb" stroke-width="0.7" opacity="0.85"/>
-  <text x="90" y="127" font-family="'SF Mono',monospace" font-size="11" fill="#61dafb" text-anchor="middle">React</text>
-  <rect x="128" y="112" width="104" height="22" rx="5" fill="#20232a" stroke="#61dafb" stroke-width="0.7" opacity="0.85"/>
-  <text x="180" y="127" font-family="'SF Mono',monospace" font-size="11" fill="#61dafb" text-anchor="middle">React Native</text>
-  <rect x="240" y="112" width="90" height="22" rx="5" fill="#1a2a4a" stroke="#3178c6" stroke-width="0.7" opacity="0.85"/>
-  <text x="285" y="127" font-family="'SF Mono',monospace" font-size="11" fill="#3178c6" text-anchor="middle">TypeScript</text>
-  <rect x="338" y="112" width="52" height="22" rx="5" fill="#2a1508" stroke="#ff5b11" stroke-width="0.7" opacity="0.85"/>
-  <text x="364" y="127" font-family="'SF Mono',monospace" font-size="11" fill="#ff5b11" text-anchor="middle">Hono</text>
-  <rect x="398" y="112" width="52" height="22" rx="5" fill="#1a1a2e" stroke="#9b8ec4" stroke-width="0.7" opacity="0.85"/>
-  <text x="424" y="127" font-family="'SF Mono',monospace" font-size="11" fill="#9b8ec4" text-anchor="middle">oRPC</text>
-  <rect x="458" y="112" width="52" height="22" rx="5" fill="#2a1d14" stroke="#dea584" stroke-width="0.7" opacity="0.85"/>
-  <text x="484" y="127" font-family="'SF Mono',monospace" font-size="11" fill="#dea584" text-anchor="middle">Rust</text>
-  <rect x="518" y="112" width="60" height="22" rx="5" fill="#0d1f3c" stroke="#2496ed" stroke-width="0.7" opacity="0.85"/>
-  <text x="548" y="127" font-family="'SF Mono',monospace" font-size="11" fill="#2496ed" text-anchor="middle">Docker</text>
-  <rect x="586" y="112" width="90" height="22" rx="5" fill="#0d1a3a" stroke="#326ce5" stroke-width="0.7" opacity="0.85"/>
-  <text x="631" y="127" font-family="'SF Mono',monospace" font-size="11" fill="#326ce5" text-anchor="middle">Kubernetes</text>
-  <rect x="684" y="112" width="120" height="22" rx="5" fill="#2a1a10" stroke="#d4784a" stroke-width="0.7" opacity="0.85"/>
-  <text x="744" y="127" font-family="'SF Mono',monospace" font-size="11" fill="#d4784a" text-anchor="middle">Agentic coding</text>
-  <line x1="36" y1="148" x2="828" y2="148" stroke="#1e2e42" stroke-width="1"/>
+  <!-- Vertuoza -->
+  <circle cx="48" cy="78" r="15" fill="none" stroke="#1d9e75" opacity=".4">
+    <animate attributeName="r" values="11;16;11" dur="2.4s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="48" cy="78" r="8" fill="#1d9e75"/>
+  <text x="76" y="84" font-family="'SF Pro Display','Segoe UI',system-ui,sans-serif" font-size="19" font-weight="800" fill="#e8e4d8">Vertuoza<tspan dx="12" font-size="13" font-weight="400" fill="#d4784a">Software Engineer · Nivelles, Belgium</tspan></text>
+  <text x="820" y="83" font-family="'SF Mono','Fira Code',monospace" font-size="12" fill="#1d9e75" text-anchor="end">current</text>
+  <rect x="76" y="96" width="49" height="22" rx="5" fill="#141c29" stroke="#61dafb" stroke-width="0.7" opacity="0.85"/>
+  <text x="100.5" y="111" font-family="'SF Mono','Fira Code',monospace" font-size="11" fill="#61dafb" text-anchor="middle">React</text>
+  <rect x="131" y="96" width="95" height="22" rx="5" fill="#141c29" stroke="#61dafb" stroke-width="0.7" opacity="0.85"/>
+  <text x="178.5" y="111" font-family="'SF Mono','Fira Code',monospace" font-size="11" fill="#61dafb" text-anchor="middle">React Native</text>
+  <rect x="232" y="96" width="82" height="22" rx="5" fill="#141c29" stroke="#3178c6" stroke-width="0.7" opacity="0.85"/>
+  <text x="273" y="111" font-family="'SF Mono','Fira Code',monospace" font-size="11" fill="#3178c6" text-anchor="middle">TypeScript</text>
+  <rect x="320" y="96" width="42" height="22" rx="5" fill="#141c29" stroke="#ff5b11" stroke-width="0.7" opacity="0.85"/>
+  <text x="341" y="111" font-family="'SF Mono','Fira Code',monospace" font-size="11" fill="#ff5b11" text-anchor="middle">Hono</text>
+  <rect x="368" y="96" width="42" height="22" rx="5" fill="#141c29" stroke="#9b8ec4" stroke-width="0.7" opacity="0.85"/>
+  <text x="389" y="111" font-family="'SF Mono','Fira Code',monospace" font-size="11" fill="#9b8ec4" text-anchor="middle">oRPC</text>
+  <rect x="416" y="96" width="42" height="22" rx="5" fill="#141c29" stroke="#dea584" stroke-width="0.7" opacity="0.85"/>
+  <text x="437" y="111" font-family="'SF Mono','Fira Code',monospace" font-size="11" fill="#dea584" text-anchor="middle">Rust</text>
+  <rect x="464" y="96" width="56" height="22" rx="5" fill="#141c29" stroke="#c8c4b8" stroke-width="0.7" opacity="0.85"/>
+  <text x="492" y="111" font-family="'SF Mono','Fira Code',monospace" font-size="11" fill="#c8c4b8" text-anchor="middle">XState</text>
+  <rect x="526" y="96" width="56" height="22" rx="5" fill="#141c29" stroke="#2496ed" stroke-width="0.7" opacity="0.85"/>
+  <text x="554" y="111" font-family="'SF Mono','Fira Code',monospace" font-size="11" fill="#2496ed" text-anchor="middle">Docker</text>
+  <rect x="588" y="96" width="82" height="22" rx="5" fill="#141c29" stroke="#326ce5" stroke-width="0.7" opacity="0.85"/>
+  <text x="629" y="111" font-family="'SF Mono','Fira Code',monospace" font-size="11" fill="#326ce5" text-anchor="middle">Kubernetes</text>
+  <rect x="676" y="96" width="108" height="22" rx="5" fill="#141c29" stroke="#d4784a" stroke-width="0.7" opacity="0.85"/>
+  <text x="730" y="111" font-family="'SF Mono','Fira Code',monospace" font-size="11" fill="#d4784a" text-anchor="middle">Agentic coding</text>
 
-  <!-- ── Masana ── -->
-  <circle cx="36" cy="176" r="7" fill="#534ab7"/>
-  <text x="60" y="172" font-family="'SF Pro Display','Segoe UI',sans-serif" font-size="20" font-weight="700" fill="#e8e4d8">Masana</text>
-  <text x="60" y="192" font-family="'SF Pro Display','Segoe UI',sans-serif" font-size="14" fill="#5a8aaa">Frontend Developer · Tournai, Belgium</text>
-  <text x="828" y="172" font-family="'SF Mono','Fira Code',monospace" font-size="13" fill="#3a6b7a" text-anchor="end">3 years</text>
-  <rect x="60" y="202" width="60" height="22" rx="5" fill="#20232a" stroke="#61dafb" stroke-width="0.7" opacity="0.85"/>
-  <text x="90" y="217" font-family="'SF Mono',monospace" font-size="11" fill="#61dafb" text-anchor="middle">React</text>
-  <rect x="128" y="202" width="104" height="22" rx="5" fill="#20232a" stroke="#61dafb" stroke-width="0.7" opacity="0.85"/>
-  <text x="180" y="217" font-family="'SF Mono',monospace" font-size="11" fill="#61dafb" text-anchor="middle">React Native</text>
-  <rect x="240" y="202" width="90" height="22" rx="5" fill="#1a2a4a" stroke="#3178c6" stroke-width="0.7" opacity="0.85"/>
-  <text x="285" y="217" font-family="'SF Mono',monospace" font-size="11" fill="#3178c6" text-anchor="middle">TypeScript</text>
-  <rect x="338" y="202" width="60" height="22" rx="5" fill="#0d1f3c" stroke="#2496ed" stroke-width="0.7" opacity="0.85"/>
-  <text x="368" y="217" font-family="'SF Mono',monospace" font-size="11" fill="#2496ed" text-anchor="middle">Docker</text>
-  <rect x="406" y="202" width="74" height="22" rx="5" fill="#2a1a10" stroke="#fc6d26" stroke-width="0.7" opacity="0.85"/>
-  <text x="443" y="217" font-family="'SF Mono',monospace" font-size="11" fill="#fc6d26" text-anchor="middle">GitLab CI</text>
-  <rect x="488" y="202" width="66" height="22" rx="5" fill="#0d1f1a" stroke="#69d3a7" stroke-width="0.7" opacity="0.85"/>
-  <text x="521" y="217" font-family="'SF Mono',monospace" font-size="11" fill="#69d3a7" text-anchor="middle">Cypress</text>
-  <line x1="36" y1="238" x2="828" y2="238" stroke="#1e2e42" stroke-width="1"/>
+  <!-- Masana -->
+  <circle cx="48" cy="166" r="6" fill="#534ab7"/>
+  <text x="76" y="172" font-family="'SF Pro Display','Segoe UI',system-ui,sans-serif" font-size="17" font-weight="700" fill="#c8c4b8">Masana<tspan dx="12" font-size="13" font-weight="400" fill="#5a8aaa">Frontend Developer · Tournai, Belgium</tspan></text>
+  <text x="820" y="171" font-family="'SF Mono','Fira Code',monospace" font-size="12" fill="#3a6b7a" text-anchor="end">3 years</text>
+  <rect x="76" y="184" width="49" height="22" rx="5" fill="#141c29" stroke="#61dafb" stroke-width="0.7" opacity="0.85"/>
+  <text x="100.5" y="199" font-family="'SF Mono','Fira Code',monospace" font-size="11" fill="#61dafb" text-anchor="middle">React</text>
+  <rect x="131" y="184" width="95" height="22" rx="5" fill="#141c29" stroke="#61dafb" stroke-width="0.7" opacity="0.85"/>
+  <text x="178.5" y="199" font-family="'SF Mono','Fira Code',monospace" font-size="11" fill="#61dafb" text-anchor="middle">React Native</text>
+  <rect x="232" y="184" width="82" height="22" rx="5" fill="#141c29" stroke="#3178c6" stroke-width="0.7" opacity="0.85"/>
+  <text x="273" y="199" font-family="'SF Mono','Fira Code',monospace" font-size="11" fill="#3178c6" text-anchor="middle">TypeScript</text>
+  <rect x="320" y="184" width="56" height="22" rx="5" fill="#141c29" stroke="#2496ed" stroke-width="0.7" opacity="0.85"/>
+  <text x="348" y="199" font-family="'SF Mono','Fira Code',monospace" font-size="11" fill="#2496ed" text-anchor="middle">Docker</text>
+  <rect x="382" y="184" width="75" height="22" rx="5" fill="#141c29" stroke="#fc6d26" stroke-width="0.7" opacity="0.85"/>
+  <text x="419.5" y="199" font-family="'SF Mono','Fira Code',monospace" font-size="11" fill="#fc6d26" text-anchor="middle">GitLab CI</text>
+  <rect x="463" y="184" width="62" height="22" rx="5" fill="#141c29" stroke="#69d3a7" stroke-width="0.7" opacity="0.85"/>
+  <text x="494" y="199" font-family="'SF Mono','Fira Code',monospace" font-size="11" fill="#69d3a7" text-anchor="middle">Cypress</text>
 
-  <!-- ── Orano ── -->
-  <circle cx="36" cy="264" r="7" fill="#3a3880"/>
-  <text x="60" y="260" font-family="'SF Pro Display','Segoe UI',sans-serif" font-size="20" font-weight="700" fill="#e8e4d8">Orano &amp; Framatome</text>
-  <text x="60" y="280" font-family="'SF Pro Display','Segoe UI',sans-serif" font-size="14" fill="#5a8aaa">Frontend Developer</text>
-  <text x="828" y="260" font-family="'SF Mono','Fira Code',monospace" font-size="13" fill="#3a6b7a" text-anchor="end">3 years</text>
-  <rect x="60" y="290" width="60" height="22" rx="5" fill="#20232a" stroke="#61dafb" stroke-width="0.7" opacity="0.85"/>
-  <text x="90" y="305" font-family="'SF Mono',monospace" font-size="11" fill="#61dafb" text-anchor="middle">React</text>
-  <rect x="128" y="290" width="104" height="22" rx="5" fill="#20232a" stroke="#61dafb" stroke-width="0.7" opacity="0.85"/>
-  <text x="180" y="305" font-family="'SF Mono',monospace" font-size="11" fill="#61dafb" text-anchor="middle">React Native</text>
-  <rect x="240" y="290" width="90" height="22" rx="5" fill="#1a2a4a" stroke="#3178c6" stroke-width="0.7" opacity="0.85"/>
-  <text x="285" y="305" font-family="'SF Mono',monospace" font-size="11" fill="#3178c6" text-anchor="middle">TypeScript</text>
-  <line x1="36" y1="326" x2="828" y2="326" stroke="#1e2e42" stroke-width="1"/>
+  <!-- Orano &amp; Framatome -->
+  <circle cx="48" cy="254" r="6" fill="#3a3880"/>
+  <text x="76" y="260" font-family="'SF Pro Display','Segoe UI',system-ui,sans-serif" font-size="17" font-weight="700" fill="#c8c4b8">Orano &amp; Framatome<tspan dx="12" font-size="13" font-weight="400" fill="#5a8aaa">Frontend Developer</tspan></text>
+  <text x="820" y="259" font-family="'SF Mono','Fira Code',monospace" font-size="12" fill="#3a6b7a" text-anchor="end">3 years</text>
+  <rect x="76" y="272" width="49" height="22" rx="5" fill="#141c29" stroke="#61dafb" stroke-width="0.7" opacity="0.85"/>
+  <text x="100.5" y="287" font-family="'SF Mono','Fira Code',monospace" font-size="11" fill="#61dafb" text-anchor="middle">React</text>
+  <rect x="131" y="272" width="95" height="22" rx="5" fill="#141c29" stroke="#61dafb" stroke-width="0.7" opacity="0.85"/>
+  <text x="178.5" y="287" font-family="'SF Mono','Fira Code',monospace" font-size="11" fill="#61dafb" text-anchor="middle">React Native</text>
+  <rect x="232" y="272" width="82" height="22" rx="5" fill="#141c29" stroke="#3178c6" stroke-width="0.7" opacity="0.85"/>
+  <text x="273" y="287" font-family="'SF Mono','Fira Code',monospace" font-size="11" fill="#3178c6" text-anchor="middle">TypeScript</text>
 
-  <!-- ── Candriam ── -->
-  <circle cx="36" cy="352" r="7" fill="#ba7517"/>
-  <text x="60" y="348" font-family="'SF Pro Display','Segoe UI',sans-serif" font-size="20" font-weight="700" fill="#e8e4d8">Candriam</text>
-  <text x="60" y="368" font-family="'SF Pro Display','Segoe UI',sans-serif" font-size="14" fill="#5a8aaa">Software Developer</text>
-  <text x="828" y="348" font-family="'SF Mono','Fira Code',monospace" font-size="13" fill="#3a6b7a" text-anchor="end">1 year</text>
-  <rect x="60" y="378" width="62" height="22" rx="5" fill="#0d1f3a" stroke="#3776ab" stroke-width="0.7" opacity="0.85"/>
-  <text x="91" y="393" font-family="'SF Mono',monospace" font-size="11" fill="#3776ab" text-anchor="middle">Python</text>
-  <rect x="130" y="378" width="44" height="22" rx="5" fill="#0d2a1a" stroke="#217346" stroke-width="0.7" opacity="0.85"/>
-  <text x="152" y="393" font-family="'SF Mono',monospace" font-size="11" fill="#217346" text-anchor="middle">VBA</text>
-  <line x1="36" y1="414" x2="828" y2="414" stroke="#1e2e42" stroke-width="1"/>
+  <!-- Candriam -->
+  <circle cx="48" cy="342" r="6" fill="#ba7517"/>
+  <text x="76" y="348" font-family="'SF Pro Display','Segoe UI',system-ui,sans-serif" font-size="17" font-weight="700" fill="#c8c4b8">Candriam<tspan dx="12" font-size="13" font-weight="400" fill="#5a8aaa">Software Developer</tspan></text>
+  <text x="820" y="347" font-family="'SF Mono','Fira Code',monospace" font-size="12" fill="#3a6b7a" text-anchor="end">1 year</text>
+  <rect x="76" y="360" width="56" height="22" rx="5" fill="#141c29" stroke="#3776ab" stroke-width="0.7" opacity="0.85"/>
+  <text x="104" y="375" font-family="'SF Mono','Fira Code',monospace" font-size="11" fill="#3776ab" text-anchor="middle">Python</text>
+  <rect x="138" y="360" width="36" height="22" rx="5" fill="#141c29" stroke="#3aa86b" stroke-width="0.7" opacity="0.85"/>
+  <text x="156" y="375" font-family="'SF Mono','Fira Code',monospace" font-size="11" fill="#3aa86b" text-anchor="middle">VBA</text>
 
-  <!-- ── Cognacq-Jay ── -->
-  <circle cx="36" cy="440" r="7" fill="#d85a30"/>
-  <text x="60" y="436" font-family="'SF Pro Display','Segoe UI',sans-serif" font-size="20" font-weight="700" fill="#e8e4d8">Cognacq-Jay</text>
-  <text x="60" y="456" font-family="'SF Pro Display','Segoe UI',sans-serif" font-size="14" fill="#5a8aaa">Tech Support &amp; Developer</text>
-  <text x="828" y="436" font-family="'SF Mono','Fira Code',monospace" font-size="13" fill="#3a6b7a" text-anchor="end">2 years</text>
-  <rect x="60" y="466" width="84" height="22" rx="5" fill="#1a1a3a" stroke="#5391fe" stroke-width="0.7" opacity="0.85"/>
-  <text x="102" y="481" font-family="'SF Mono',monospace" font-size="11" fill="#5391fe" text-anchor="middle">Powershell</text>
-  <line x1="36" y1="502" x2="828" y2="502" stroke="#1e2e42" stroke-width="1"/>
+  <!-- Cognacq-Jay -->
+  <circle cx="48" cy="430" r="6" fill="#d85a30"/>
+  <text x="76" y="436" font-family="'SF Pro Display','Segoe UI',system-ui,sans-serif" font-size="17" font-weight="700" fill="#c8c4b8">Cognacq-Jay<tspan dx="12" font-size="13" font-weight="400" fill="#5a8aaa">Tech Support &amp; Developer</tspan></text>
+  <text x="820" y="435" font-family="'SF Mono','Fira Code',monospace" font-size="12" fill="#3a6b7a" text-anchor="end">2 years</text>
+  <rect x="76" y="448" width="82" height="22" rx="5" fill="#141c29" stroke="#5391fe" stroke-width="0.7" opacity="0.85"/>
+  <text x="117" y="463" font-family="'SF Mono','Fira Code',monospace" font-size="11" fill="#5391fe" text-anchor="middle">Powershell</text>
 
-  <!-- ── TF1 ── -->
-  <circle cx="36" cy="528" r="7" fill="#555060"/>
-  <text x="60" y="524" font-family="'SF Pro Display','Segoe UI',sans-serif" font-size="20" font-weight="700" fill="#e8e4d8">TF1</text>
-  <text x="60" y="544" font-family="'SF Pro Display','Segoe UI',sans-serif" font-size="14" fill="#5a8aaa">Cook — yes, really</text>
-  <text x="828" y="524" font-family="'SF Mono','Fira Code',monospace" font-size="13" fill="#3a6b7a" text-anchor="end">3 years</text>
-  <rect x="60" y="554" width="54" height="22" rx="5" fill="#2a2030" stroke="#887880" stroke-width="0.7" opacity="0.85"/>
-  <text x="87" y="569" font-family="'SF Mono',monospace" font-size="11" fill="#887880" text-anchor="middle">Knives</text>
+  <!-- TF1 -->
+  <circle cx="48" cy="518" r="6" fill="#555060"/>
+  <text x="76" y="524" font-family="'SF Pro Display','Segoe UI',system-ui,sans-serif" font-size="17" font-weight="700" fill="#c8c4b8">TF1<tspan dx="12" font-size="13" font-weight="400" fill="#5a8aaa">Cook — yes, really</tspan></text>
+  <text x="820" y="523" font-family="'SF Mono','Fira Code',monospace" font-size="12" fill="#3a6b7a" text-anchor="end">3 years</text>
+  <rect x="76" y="536" width="56" height="22" rx="5" fill="#141c29" stroke="#887880" stroke-width="0.7" opacity="0.85"/>
+  <text x="104" y="551" font-family="'SF Mono','Fira Code',monospace" font-size="11" fill="#887880" text-anchor="middle">Knives</text>
 </svg>
