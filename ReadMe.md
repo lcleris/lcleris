@@ -49,6 +49,7 @@ hobbies: [Gaming, Cinema, Cars, Cooking]
 ![TanStack DB](https://img.shields.io/badge/TanStack_DB-ff4154?style=flat&logo=reactquery&logoColor=white)
 ![TanStack Form](https://img.shields.io/badge/TanStack_Form-ff4154?style=flat&logo=reactquery&logoColor=white)
 ![TanStack Table](https://img.shields.io/badge/TanStack_Table-ff4154?style=flat&logo=reactquery&logoColor=white)
+![XState](https://img.shields.io/badge/XState-2c3e50?style=flat&logo=xstate&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06b6d4?style=flat&logo=tailwindcss&logoColor=white)
 ![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-000000?style=flat&logo=shadcnui&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646cff?style=flat&logo=vite&logoColor=white)
@@ -77,6 +78,9 @@ hobbies: [Gaming, Cinema, Cars, Cooking]
 ![Neovim](https://img.shields.io/badge/Neovim-57a143?style=flat&logo=neovim&logoColor=white)
 ![Fish](https://img.shields.io/badge/Fish-34c534?style=flat&logo=fishshell&logoColor=white)
 ![Bun](https://img.shields.io/badge/Bun-fbf0df?style=flat&logo=bun&logoColor=000)
+![Turborepo](https://img.shields.io/badge/Turborepo-000000?style=flat&logo=turborepo&logoColor=white)
+![oxlint](https://img.shields.io/badge/oxlint-1a1a2e?style=flat&logoColor=white)
+![Sentry](https://img.shields.io/badge/Sentry-362d59?style=flat&logo=sentry&logoColor=white)
 
 **Agentic coding**
 
