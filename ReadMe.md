@@ -86,6 +86,7 @@ hobbies: [Gaming, Cinema, Cars, Cooking]
 
 ![Claude Code](https://img.shields.io/badge/Claude_Code-d97757?style=flat&logo=claude&logoColor=white)
 ![MCP](https://img.shields.io/badge/MCP-1a1a2e?style=flat&logo=modelcontextprotocol&logoColor=white)
+![T3 Code](https://img.shields.io/badge/T3_Code-1a1a2e?style=flat&logoColor=white)
 
 **Testing**
 
