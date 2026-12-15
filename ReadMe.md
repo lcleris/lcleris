@@ -4,10 +4,6 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&pause=800&color=9B8EC4&center=true&vCenter=true&width=500&lines=Agentic+coding+%C2%B7+React+Native+%C2%B7+Rust;Currently+learning+Go%2C+Rust+%26+Tauri;Clean+code+%26+clean+architecture)](https://git.io/typing-svg)
-
-<br/>
-
 [![Website](https://img.shields.io/badge/loan--cleris.com-1a1a2e?style=flat&logo=safari&logoColor=9b8ec4)](https://loan-cleris.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0a66c2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/loan-cleris/)
 [![Instagram](https://img.shields.io/badge/Instagram-e1306c?style=flat&logo=instagram&logoColor=white)](https://instagram.com/loan_cleris/)
